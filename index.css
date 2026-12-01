@@ -1,8 +1,154 @@
-.circulo{
-    width: 200px;         
-    height: 200px;       
-    border-radius: 50%;  
-    background-color: rgb(255, 255, 255);   
-    position: relative;  
-    overflow: hidden;     
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #222222;
+}
+
+header {
+    background-color: #12345a;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tarjeta-perfil {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 15px;
+    padding: 25px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titol-principal {
+    margin: 0 0 15px 0;
+    font-size: 28px;
+    color: #12345a;
+}
+
+.circulo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: #e6ebf2;
+    position: relative;
+    overflow: hidden;
+}
+
+.circulo img {
+    width: 200px;
+    height: 200px;
+    margin: 0;
+    border: none;
+}
+
+nav {
+    background-color: #0b223d;
+    padding: 15px 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+main {
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #cccccc;
+}
+
+h2 {
+    color: #12345a;
+    font-size: 24px;
+}
+
+h3 {
+    color: #245b8f;
+    font-size: 19px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.text-intro {
+    background-color: #f2f4f8;
+    padding: 15px;
+    border: 1px solid #cccccc;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+a {
+    color: #1769aa;
+}
+
+section {
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    margin: 20px 0;
+    border: 1px solid #cccccc;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #12345a;
+    color: white;
+}
+
+tfoot td {
+    font-weight: bold;
+    background-color: #e6ebf2;
+}
+
+footer {
+    background-color: #12345a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #66d9ef;
 }

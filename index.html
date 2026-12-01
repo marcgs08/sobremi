@@ -6,34 +6,108 @@
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-     <div class="circulo">
-        <img src="images/marc.png" width="200" height="200" alt="marc">
-        <div class="texto">
-            Marc Garcia Santasusana
+
+    <header id="inici">
+        <div class="tarjeta-perfil">
+            <h1 class="titol-principal">Marc Garcia Santasusana</h1>
+            <div class="circulo">
+                <img src="images/marc.png" alt="Foto de Marc Garcia Santasusana">
+            </div>
         </div>
-    </div>
+    </header>
 
-    <table>
-        <tr>
-            <td><p><a href="#sobre-mi">Sobre mí</a></p></td>
-            <td><p><a href="#skills">Skills</a></p></td>
-            <td><p><a href="#estudios">Estudios</a></p></td>
-            <td><p><a href="#experiencia">Experiencia</a></p></td>
-        </tr>
-    </table>
-
-    <div id="sobre-mi">
-        <h2>Sobre mí</h2>
-        <p class="text-intro">
-            Hola, soy Marc, un estudiante de SMX (Sistemas Microinformáticos i Redes) en FP Llefia. Me gusta el trabajo en equipo y afrontar nuevos retos.
-        </p>
-    </div>
-
-    <div id="skills">
-        <h2>Skills</h2>
+    <nav>
         <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#estudios">Estudios</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
         </ul>
-    </div>
+    </nav>
+
+    <main>
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+            <p class="text-intro">
+                Hola, soy Marc, un estudiante de SMX (Sistemas Microinformáticos i Redes) en FP Llefia. Me gusta el trabajo en equipo y afrontar nuevos retos.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <p>Estas son mis principales habilidades técnicas y personales:</p>
+            <ul>
+                <li>Desarrollo web básico con HTML5 y CSS3</li>
+                <li>Trabajo en equipo y comunicación efectiva</li>
+                <li>Resolución de problemas y organización</li>
+                <li>Idiomas: Español, Catalán e Inglés</li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="estudios">
+            <h2>Estudios</h2>
+            <p>Formación académica cursada hasta la actualidad:</p>
+
+            <table>
+                <caption>Historial Académico</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Año</th>
+                        <th scope="col">Titulación</th>
+                        <th scope="col">Centro Educativo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2024 - Actualidad</td>
+                        <td>Ciclo Formativo de Grado Medio / Superior</td>
+                        <td>Instituto Tecnológico</td>
+                    </tr>
+                    <tr>
+                        <td>2020 - 2024</td>
+                        <td>Educación Secundaria Obligatoria (ESO)</td>
+                        <td>Institut d'Educació Secundària</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Formación complementaria en herramientas digitales y ofimática.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="experiencia">
+            <h2>Experiencia</h2>
+            <p>Experiencia laboral y proyectos realizados:</p>
+
+            <table>
+                <caption>Experiencia Profesional</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Periodo</th>
+                        <th scope="col">Puesto</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Prácticas</td>
+                        <td>Soporte técnico</td>
+                    </tr>
+                    <tr>
+                        <td>Trabajo actual</td>
+                        <td>Cm (Comunity Manager), Atención al cliente / soporte</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Marc Garcia Santasusana - <a href="#inici">Volver arriba</a></p>
+    </footer>
+
+</body>
+</html>
